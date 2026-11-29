@@ -1,0 +1,5 @@
+# Direct dependencies. Install requirements.lock for the verified full environment.
+fastapi==0.165.0
+uvicorn==0.48.0
+httpx2==2.16.2
+pytest==9.2.0

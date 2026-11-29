@@ -1,0 +1,56 @@
+venv/
+__pycache__/
+*.pyc
+data/sessions/
+.streamlit/
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Frontend
+node_modules/
+dist/
+.vite/
+playwright-report/
+test-results/
+
+# Credentials and configuration
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Private fitness records
+/data/sessions/
+/data/templates/
+/data/Body_Log.csv
+/data/Workout_Log.csv
+/data/master_log.csv
+/data/muscle_volume_log.csv
+/data/workout_sessions.csv
+/data/workout_templates.csv
+/data/local/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Public distribution: only these catalog files are tracked
+/data/*
+!/data/catalog.metadata.json
+!/data/catalog.manifest.json

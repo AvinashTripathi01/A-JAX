@@ -1,0 +1,28 @@
+{
+  "verified_on": "2026-11-28",
+  "npm": {
+    "tool": "npm audit",
+    "version": "10.9.7",
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    }
+  },
+  "python": {
+    "tool": "pip-audit",
+    "version": "2.10.1",
+    "dependencies_checked": 22,
+    "vulnerabilities": 0,
+    "mode": "Exact pinned entries: --no-deps --disable-pip"
+  },
+  "lock_sha256": {
+    "backend/requirements.lock": "c4c7662466f89384ef9f6533086c31f63baad6193a895a18f5d2788d8af40ff8",
+    "frontend/package-lock.json": "11676f907821c3bdb53421710be3ecc2d5e4a89a59383330f4e099f7cc40bd45"
+  },
+  "scope": "Known advisories at the time checked; not a guarantee of security. Legacy root dependencies are outside the V1 runtime.",
+  "milestone": "M10 remediation; repeated against unchanged M9 locks"
+}
