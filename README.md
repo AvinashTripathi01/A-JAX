@@ -1,5 +1,8 @@
 # A-JAX
 
+[![V1 verification](https://github.com/AvinashTripathi01/A-JAX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AvinashTripathi01/A-JAX/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A local-first training workspace for anatomy-led exercise discovery, reusable workout planning, set-by-set logging and descriptive training analytics.
 
 ![Muscle Explorer](docs/screenshots/explorer-desktop.png)
@@ -44,7 +47,7 @@ npm --prefix frontend run build
 AJAX_PYTHON="$PWD/.venv/bin/python" npm --prefix frontend run test:e2e
 ```
 
-Browser checks launch an isolated API and built frontend using synthetic records. The included CI workflow repeats verification and dependency audits. See [verification status](docs/DEVELOPMENT_STATUS.md) for the distinction between source-checkpoint and clean-export evidence.
+Browser checks launch an isolated API and built frontend using synthetic records. The included CI workflow repeats verification and dependency audits. The first public run passed all 98 automated tests (68 backend, 17 JavaScript, 13 browser), both anatomy geometry checks, formatting, build and dependency audits. [Verification run](https://github.com/AvinashTripathi01/A-JAX/actions/runs/46270639268). See [verification status](docs/DEVELOPMENT_STATUS.md) for the distinction between source-checkpoint and clean-export evidence.
 
 ## Screenshots
 
@@ -72,4 +75,4 @@ Analytics describe recorded training, not measured muscle activation, physiologi
 
 ## Licensing
 
-A-JAX's own code is intended to be released under the [MIT License](LICENSE), subject to copyright-holder confirmation and final release approval. Third-party packages, artwork, fonts and dataset metadata retain their respective terms; see [data provenance](docs/DATA_PROVENANCE.md) and [bundled notices](frontend/public/third-party-notices.txt).
+A-JAX’s project-owned code is released under the [MIT License](LICENSE). Third-party packages, artwork, fonts and dataset metadata retain their respective terms; see [data provenance](docs/DATA_PROVENANCE.md) and [bundled notices](frontend/public/third-party-notices.txt).
